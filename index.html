@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="m-0 p-0 box-border">
+    <h1 class= "container text-2xl text-center bg-gray-100 pt-8 pb-5">Basic Programming Quiz</h1>
+    <form action="submit_quiz" method="post">
+        <div class="container mx-auto mt-4 px-7 mb-5">
+            <p class="pb-3">1. What does HTML stand for?</p>
+            <input type="radio" id="q1a1" name="q1" value="Hyper Text Markup Language">
+            <label for="q1a1">HyperText Markup Language</label><br>
+            <input type="radio" id="q1a2" name="q1" value="Home Tool Markup Language">
+            <label for="q1a2">Home Tool Markup Language</label><br>
+            <input type="radio" id="q1a3" name="q1" value="Hyperlinks and Text Markup Language">
+            <label for="q1a3">Hyperlinks and Markup Language</label><br>
+            <input type="radio" id="q1a4" name="q1" value="None of the above">
+            <label for="q1a4">None of the above</label><br>
+        </div>
+
+        <div class="container mx-auto mt-4 px-7 mb-5">
+            <p class="pb-3">2. Which language is used for styling web pages?</p>
+            <input type="radio" id="q2a1" name="q2" value="HTML">
+            <label for="q2a1">HTML</label><br>
+            <input type="radio" id="q2a2" name="q2" value="CSS">
+            <label for="q2a2">CSS</label><br>
+            <input type="radio" id="q2a3" name="q2" value="JavaScript">
+            <label for="q2a3">JavaScript</label><br>
+            <input type="radio" id="q2a4" name="q2" value="Python">
+            <label for="q2a4">Python</label><br>
+        </div>
+
+        <div class="container mx-auto mt-4 px-7 mb-5">
+            <p class="pb-3">3. Which programming language is primarily used for web development?</p>
+            <input type="radio" id="q3a1" name="q3" value="Python">
+            <label for="q3a1">Python</label><br>
+            <input type="radio" id="q3a2" name="q3" value="JavaScript">
+            <label for="q3a2">JavaScript</label><br>
+            <input type="radio" id="q3a3" name="q3" value="C++">
+            <label for="q3a3">C++</label><br>
+            <input type="radio" id="q3a4" name="q3" value="Java">
+            <label for="q3a4">Java</label><br>
+        </div>
+
+        <div class="container mx-auto mt-4 px-7 mb-5">
+            <p class="pb-3">4. What does CSS stand for?</p>
+            <input type="radio" id="q4a1" name="q4" value="Cascading Style Sheets">
+            <label for="q4a1">Cascading Style Sheets</label><br>
+            <input type="radio" id="q4a2" name="q4" value="Computer Style Sheets">
+            <label for="q4a2">Computer Style Sheets</label><br>
+            <input type="radio" id="q4a3" name="q4" value="Creative Style Sheets">
+            <label for="q4a3">Creative Style Sheets</label><br>
+            <input type="radio" id="q4a4" name="q4" value="None of the above">
+            <label for="q4a4">None of the above</label><br>
+        </div>
+        <button id="submitQuiz" class="container text-center font-bold text-2xl bg-emerald-500 py-5">Submit</button>
+    </form>
+
+    <script src="script/main.js"></script>
+</body>
+</html>
